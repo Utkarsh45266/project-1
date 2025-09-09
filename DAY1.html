@@ -1,12 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GENERATE YOUR PASSWORD</title>
+  <link rel="stylesheet" href="day1.css">
 </head>
 <body>
-    a simple webpage
-
+  
+  <h1  id="21">Welcome to the Password Generator</h1>
+  <h2  id="21">Click the button below to generate a secure password.</h2>
+  <div class="container">
+  <h1>Generate a <br><span>Random Password</span></h1>
+  <div class="display">
+    <input type="text" id="password" placeholder="Password">
+    <button id="generate" onclick="generatePassword()">Generate Password</button>
+    <button id="generate" onclick="copyPassword()">Copy</button>
+  </div>
+</div>
+  <script src="day1.js"></script>
 </body>
 </html>
